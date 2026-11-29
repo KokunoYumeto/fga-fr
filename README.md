@@ -1,5 +1,7 @@
 # FGA en français : les *Fondements de la géométrie algébrique* de Grothendieck
 
+**À lire en ligne :** FGA ([français](https://kokunoyumeto.github.io/ega-fga-sga/fr/fga/)). Sur le site, chaque énoncé et chaque paragraphe numéroté a sa propre adresse, les renvois sont des liens et le texte se cherche ; le site est construit à partir de ce dépôt.
+
 Une transcription en LaTeX des *Fondements de la géométrie algébrique* (FGA) d'Alexandre Grothendieck : ses huit
 exposés au Séminaire Bourbaki de 1957 à 1962 (n° 149, 182, 190, 195, 212, 221, 232 et 236), leurs errata et les
 Commentaires de 1962, en édition corrigée. Les exposés traitent de la dualité des faisceaux cohérents, de géométrie
