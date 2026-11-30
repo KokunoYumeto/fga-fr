@@ -46,8 +46,10 @@ blanc) ; exposé 221, p. 272 (Z/K pour Z/X) ; exposé 232, p. 143 (Pic sans prim
 L'imprimé est un tapuscrit : toutes les lettres y sont droites, l'emphase y est soulignée, et les lettres rondes portent un
 trait ondulé tracé à la main. Le lecteur du 19 novembre 2026 gardait cet aspect. Depuis le 30 novembre 2026, le lecteur
 compose le même texte comme on compose d'ordinaire les mathématiques : lettres en italique, soulignement rendu par
-l'italique, lettres rondes (grasses pour P, Z, Q, R et G) à la place du trait ondulé, noms de foncteurs soulignés, titres en
-gras. Un second PDF garde l'aspect du tapuscrit. Les deux viennent des mêmes sources (`fr/main.tex` et
+l'italique, lettres rondes ou grasses à la place des lettres soulignées d'un trait ondulé, titres en gras. Les noms de
+foncteurs gardent leur trait ondulé : l'imprimé distingue ainsi le foncteur (trait ondulé) du schéma qui le représente (trait
+droit) ; de même les foncteurs P et D de l'exposé 232 et les pro-objets X de l'exposé 195. Un second PDF garde l'aspect du
+tapuscrit. Les deux viennent des mêmes sources (`fr/main.tex` et
 `fr/main-tel-que-dactylographie.tex`) : le texte est le même, mot pour mot et signe pour signe. Présentation de lecture,
 compilation et vérification : Claude Opus 5.5 (Anthropic), effort max.
 
@@ -72,9 +74,9 @@ Toutes les éditions d'EGA, de FGA et de SGA de ce projet sont recensées dans
 
 ## Contenu
 
-- [Lecteur PDF, présentation de lecture](https://github.com/KokunoYumeto/fga-fr/releases/download/fga-fr-2026-11-30/fga-fr-2026-11-30.pdf) :
+- [Lecteur PDF, présentation de lecture](https://github.com/KokunoYumeto/fga-fr/releases/download/fga-fr-2026-11-30b/fga-fr-2026-11-30b.pdf) :
   les huit exposés, chacun suivi de ses errata, et les Commentaires de 1962.
-- [Le même texte tel que dactylographié](https://github.com/KokunoYumeto/fga-fr/releases/download/fga-fr-2026-11-30/fga-fr-2026-11-30-tel-que-dactylographie.pdf) :
+- [Le même texte tel que dactylographié](https://github.com/KokunoYumeto/fga-fr/releases/download/fga-fr-2026-11-30b/fga-fr-2026-11-30b-tel-que-dactylographie.pdf) :
   l'aspect du tapuscrit (lettres droites, soulignements).
 - [sources/current](sources/current/README.md) : les sources LaTeX, un fichier par exposé (`149.tex` à `236.tex`),
   par liste d'errata (`e149.tex` à `e236.tex`) et pour les Commentaires (`com.tex`). Compiler `fr/main.tex` avec

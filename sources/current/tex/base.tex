@@ -80,39 +80,55 @@
 
 % ---------------------------------------------------------------------------------------------------------------
 % Two looks of one text (30 November 2026). The print is a typescript: every letter is upright, emphasis is typed as
-% underlining, and letters of the print's script alphabet carry a hand-drawn wavy underline. The sources keep all of
-% this (\symup, \uline, \uwave). The reading edition sets it as mathematics is usually set: letters in italics, typed
-% underlining as emphasis, a wavy underlined capital as a script (or, for P, Z, Q, R, G, bold) letter, a wavy
-% underlined name of a functor underlined, headings in bold. Nothing in the text changes. With
-% \newcommand{\FgaTypedLook}{} before this file is read, everything is set as it was typed.
+% underlining, and some letters and names carry a hand-drawn wavy underline. The sources keep all of this (\symup,
+% \uline, \uwave). The reading edition sets it as mathematics is usually set: letters in italics, typed underlining as
+% emphasis, a wavy underlined capital as a script letter (or, for number systems and the like, a bold one), headings in
+% bold. A wavy underlined name keeps its wave, because the print sets the functor (wavy underline) apart from the scheme
+% that represents it (straight underline); so do the functors P and D of exposé 232 and the pro-objects X of exposé
+% 195. Nothing in the text changes. With \newcommand{\FgaTypedLook}{} before this file is read, everything is set as it
+% was typed.
 % ---------------------------------------------------------------------------------------------------------------
 \ifdefined\FgaTypedLook\else
 % every shape at one size (matching the x-height of each shape set the italics at 8.9pt beside 10.1pt)
 \setmainfont{TeX Gyre Pagella}[Scale=0.919]
 \let\FgaTypedWave\uwave
 \ExplSyntaxOn
+\tl_new:N \g_fga_sid_tl
+\cs_new_eq:NN \fga_sid_old:n \sid
+\cs_set_protected:Npn \sid #1 { \tl_gset:Nn \g_fga_sid_tl { #1 } \fga_sid_old:n { #1 } }
 \cs_new_protected:Npn \fga_script:n #1 { \ensuremath { \mathcal { #1 } } }
 \cs_new_protected:Npn \fga_bold:n #1 { \ensuremath { \mathbf { #1 } } }
 \cs_new_protected:Npn \fga_frak:n #1 { \ensuremath { \mathfrak { #1 } } }
-\cs_new_protected:Npn \fga_functor:n #1 { \ensuremath { \underline { \operatorname { #1 } } } }
+\cs_new_protected:Npn \fga_name:n #1 { \FgaTypedWave { \normalfont #1 } }
+\cs_new_protected:Npn \fga_letter:n #1 { \FgaTypedWave { $ #1 $ } }
 \cs_new_protected:Npn \fga_wave:n #1
   {
-    \str_case:nnF { #1 }
+    \str_case_e:nnF { \g_fga_sid_tl / #1 }
       {
-        { A } { \fga_script:n { A } } { C } { \fga_script:n { C } } { D } { \fga_script:n { D } }
-        { F } { \fga_script:n { F } } { I } { \fga_script:n { I } } { J } { \fga_script:n { J } }
-        { L } { \fga_script:n { L } } { O } { \fga_script:n { O } } { S } { \fga_script:n { S } }
-        { U } { \fga_script:n { U } }
-        { G } { \fga_bold:n { G } } { P } { \fga_bold:n { P } } { Q } { \fga_bold:n { Q } }
-        { R } { \fga_bold:n { R } } { Z } { \fga_bold:n { Z } }
-        { p } { \fga_frak:n { p } } { q } { \fga_frak:n { q } }
-        { X } { \FgaTypedWave { X } }
-        { Aut } { \fga_functor:n { Aut } } { Div } { \fga_functor:n { Div } } { Ext } { \fga_functor:n { Ext } }
-        { Gl } { \fga_functor:n { Gl } } { Grass } { \fga_functor:n { Grass } } { Hilb } { \fga_functor:n { Hilb } }
-        { Hom } { \fga_functor:n { Hom } } { Pic } { \fga_functor:n { Pic } } { Quot } { \fga_functor:n { Quot } }
-        { Sch } { \fga_functor:n { Sch } } { Tor } { \fga_functor:n { Tor } }
+        { 195/G } { \fga_script:n { G } }
+        { 195/X } { \fga_letter:n { X } }
+        { 212/R } { \fga_script:n { R } }
+        { 221/C } { \fga_bold:n { C } } { 232/C } { \fga_bold:n { C } } { 236/C } { \fga_bold:n { C } }
+        { 232/D } { \fga_letter:n { D } } { 232/P } { \fga_letter:n { P } }
       }
-      { \emph { #1 } }
+      {
+        \str_case:nnF { #1 }
+          {
+            { A } { \fga_script:n { A } } { C } { \fga_script:n { C } } { D } { \fga_script:n { D } }
+            { F } { \fga_script:n { F } } { I } { \fga_script:n { I } } { J } { \fga_script:n { J } }
+            { L } { \fga_script:n { L } } { O } { \fga_script:n { O } } { S } { \fga_script:n { S } }
+            { U } { \fga_script:n { U } }
+            { G } { \fga_bold:n { G } } { P } { \fga_bold:n { P } } { Q } { \fga_bold:n { Q } }
+            { R } { \fga_bold:n { R } } { Z } { \fga_bold:n { Z } }
+            { p } { \fga_frak:n { p } } { q } { \fga_frak:n { q } }
+            { X } { \fga_letter:n { X } }
+            { Aut } { \fga_name:n { Aut } } { Div } { \fga_name:n { Div } } { Ext } { \fga_name:n { Ext } }
+            { Gl } { \fga_name:n { Gl } } { Grass } { \fga_name:n { Grass } } { Hilb } { \fga_name:n { Hilb } }
+            { Hom } { \fga_name:n { Hom } } { Pic } { \fga_name:n { Pic } } { Quot } { \fga_name:n { Quot } }
+            { Sch } { \fga_name:n { Sch } } { Tor } { \fga_name:n { Tor } }
+          }
+          { \emph { #1 } }
+      }
   }
 \ExplSyntaxOff
 \protected\def\uwave#1{\csname fga_wave:n\endcsname{#1}}
