@@ -77,3 +77,67 @@
   \par\medskip\noindent\textnormal{#2%
   \if\relax\detokenize{#3}\relax\else\space#3\fi#1}\enspace
 }
+
+% ---------------------------------------------------------------------------------------------------------------
+% Two looks of one text (30 November 2026). The print is a typescript: every letter is upright, emphasis is typed as
+% underlining, and letters of the print's script alphabet carry a hand-drawn wavy underline. The sources keep all of
+% this (\symup, \uline, \uwave). The reading edition sets it as mathematics is usually set: letters in italics, typed
+% underlining as emphasis, a wavy underlined capital as a script (or, for P, Z, Q, R, G, bold) letter, a wavy
+% underlined name of a functor underlined, headings in bold. Nothing in the text changes. With
+% \newcommand{\FgaTypedLook}{} before this file is read, everything is set as it was typed.
+% ---------------------------------------------------------------------------------------------------------------
+\ifdefined\FgaTypedLook\else
+% every shape at one size (matching the x-height of each shape set the italics at 8.9pt beside 10.1pt)
+\setmainfont{TeX Gyre Pagella}[Scale=0.919]
+\let\FgaTypedWave\uwave
+\ExplSyntaxOn
+\cs_new_protected:Npn \fga_script:n #1 { \ensuremath { \mathcal { #1 } } }
+\cs_new_protected:Npn \fga_bold:n #1 { \ensuremath { \mathbf { #1 } } }
+\cs_new_protected:Npn \fga_frak:n #1 { \ensuremath { \mathfrak { #1 } } }
+\cs_new_protected:Npn \fga_functor:n #1 { \ensuremath { \underline { \operatorname { #1 } } } }
+\cs_new_protected:Npn \fga_wave:n #1
+  {
+    \str_case:nnF { #1 }
+      {
+        { A } { \fga_script:n { A } } { C } { \fga_script:n { C } } { D } { \fga_script:n { D } }
+        { F } { \fga_script:n { F } } { I } { \fga_script:n { I } } { J } { \fga_script:n { J } }
+        { L } { \fga_script:n { L } } { O } { \fga_script:n { O } } { S } { \fga_script:n { S } }
+        { U } { \fga_script:n { U } }
+        { G } { \fga_bold:n { G } } { P } { \fga_bold:n { P } } { Q } { \fga_bold:n { Q } }
+        { R } { \fga_bold:n { R } } { Z } { \fga_bold:n { Z } }
+        { p } { \fga_frak:n { p } } { q } { \fga_frak:n { q } }
+        { X } { \FgaTypedWave { X } }
+        { Aut } { \fga_functor:n { Aut } } { Div } { \fga_functor:n { Div } } { Ext } { \fga_functor:n { Ext } }
+        { Gl } { \fga_functor:n { Gl } } { Grass } { \fga_functor:n { Grass } } { Hilb } { \fga_functor:n { Hilb } }
+        { Hom } { \fga_functor:n { Hom } } { Pic } { \fga_functor:n { Pic } } { Quot } { \fga_functor:n { Quot } }
+        { Sch } { \fga_functor:n { Sch } } { Tor } { \fga_functor:n { Tor } }
+      }
+      { \emph { #1 } }
+  }
+\ExplSyntaxOff
+\protected\def\uwave#1{\csname fga_wave:n\endcsname{#1}}
+\protected\def\uline#1{\emph{#1}}
+\AtBeginDocument{\protected\def\symup#1{#1}}
+\makeatletter
+\newcommand{\FgaPlainHeading}{\let\normalfont\relax\let\uwave\@firstofone\let\uline\@firstofone}
+\renewcommand{\fsection}[2]{%
+  \section*{\FgaPlainHeading #1. #2}%
+  \addcontentsline{toc}{section}{#1. #2}%
+}
+\makeatother
+\renewcommand{\seminar}[1]{%
+  \begin{flushleft}\sffamily Séminaire BOURBAKI\\#1\end{flushleft}%
+}
+\renewcommand{\paperhead}[2]{%
+  \begin{center}
+    {\Large\bfseries #1\par}
+    \vspace{0.6\baselineskip}
+    #2
+  \end{center}
+  \vspace{0.8\baselineskip}
+}
+\renewcommand{\result}[3][. -]{%
+  \par\medskip\noindent\textbf{#2%
+  \if\relax\detokenize{#3}\relax\else\space#3\fi}#1\enspace
+}
+\fi

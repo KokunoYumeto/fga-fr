@@ -20,6 +20,9 @@ leurs errata et les Commentaires de 1962** (211 pages). Il a établi une couche 
 contrôlé le français corrigé publié ici : chaque leçon contre l'imprimé, chaque correction justifiée ou remplacée par la
 leçon imprimée, les coquilles de l'original corrigées. Le français corrigé compte **10 434 modifications** (lecture de
 l'imprimé 9 713, coquille de l'original 267, structure 340, typographie 114), et 20 741 avec la couche tel qu'imprimé.
+Comptées une à une le 30 novembre 2026, 6 218 de ces 10 434 ne font que redresser les lettres des formules (l'imprimé est
+un tapuscrit, où toutes les lettres sont droites), 1 131 ne touchent que le soulignement et 415 que la forme d'une
+lettre ; les 2 670 autres portent sur les mots, les formules, la ponctuation et la disposition.
 La seconde lecture de ces modifications et les notes ne sont pas encore faites ; une suite du contrôle est prévue. La
 relecture des traductions sur ce français a commencé (anglais, exposés 149 et 182).
 
@@ -37,6 +40,16 @@ composée sur trois lignes alignées ; des énoncés soulignés que le préambul
 u ») ; exposé 182, p. 205 (Aut(X_n)) ; exposé 195, p. 376 (parenthèse manquante) ; exposé 212, p. 107 (S′ laissé en
 blanc) ; exposé 221, p. 272 (Z/K pour Z/X) ; exposé 232, p. 143 (Pic sans prime dans (1.3)) ; exposé 236, p. 223
 (l'ordre G^τ, G^σ, G^ρ). Dans les sept cas, l'imprimé est bien tel que le relevé le dit.
+
+## Deux présentations d'un même texte
+
+L'imprimé est un tapuscrit : toutes les lettres y sont droites, l'emphase y est soulignée, et les lettres rondes portent un
+trait ondulé tracé à la main. Le lecteur du 19 novembre 2026 gardait cet aspect. Depuis le 30 novembre 2026, le lecteur
+compose le même texte comme on compose d'ordinaire les mathématiques : lettres en italique, soulignement rendu par
+l'italique, lettres rondes (grasses pour P, Z, Q, R et G) à la place du trait ondulé, noms de foncteurs soulignés, titres en
+gras. Un second PDF garde l'aspect du tapuscrit. Les deux viennent des mêmes sources (`fr/main.tex` et
+`fr/main-tel-que-dactylographie.tex`) : le texte est le même, mot pour mot et signe pour signe. Présentation de lecture,
+compilation et vérification : Claude Opus 5.5 (Anthropic), effort max.
 
 ## État
 
@@ -59,11 +72,14 @@ Toutes les éditions d'EGA, de FGA et de SGA de ce projet sont recensées dans
 
 ## Contenu
 
-- [Lecteur PDF, édition du 19 novembre 2026 (b)](https://github.com/KokunoYumeto/fga-fr/releases/download/fga-fr-2026-11-19b/fga-fr-2026-11-19b.pdf) :
+- [Lecteur PDF, présentation de lecture](https://github.com/KokunoYumeto/fga-fr/releases/download/fga-fr-2026-11-30/fga-fr-2026-11-30.pdf) :
   les huit exposés, chacun suivi de ses errata, et les Commentaires de 1962.
+- [Le même texte tel que dactylographié](https://github.com/KokunoYumeto/fga-fr/releases/download/fga-fr-2026-11-30/fga-fr-2026-11-30-tel-que-dactylographie.pdf) :
+  l'aspect du tapuscrit (lettres droites, soulignements).
 - [sources/current](sources/current/README.md) : les sources LaTeX, un fichier par exposé (`149.tex` à `236.tex`),
   par liste d'errata (`e149.tex` à `e236.tex`) et pour les Commentaires (`com.tex`). Compiler `fr/main.tex` avec
-  LuaLaTeX depuis le dossier `fr`, en trois passes ; le préambule commun est `tex/base.tex`.
+  LuaLaTeX depuis le dossier `fr`, en trois passes (ou `fr/main-tel-que-dactylographie.tex` pour l'aspect du tapuscrit) ;
+  le préambule commun est `tex/base.tex`.
 - [raw/check-2026-11-18](raw/check-2026-11-18) : les relevés du contrôle du 18 novembre 2026 et de la réparation de
   la compilation.
 - [releases/2026-08-30-r1](releases/2026-08-30-r1) : les fichiers de la publication du 30 août 2026, avec le relevé
