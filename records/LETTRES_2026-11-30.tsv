@@ -1,0 +1,33 @@
+fichier	page_imprimée	avant	après	nombre	ce_que_porte_l_imprimé	lu_par
+221.tex	255	\mathfrak P	\mathcal P	2	P de la même fonte ronde que O (p. 255-257, 260, 266 ; errata p. 302)	Claude Opus 5.5 (Anthropic), effort max, 30 novembre 2026
+221.tex	256	\mathfrak P	\mathcal P	10	P de la même fonte ronde que O (p. 255-257, 260, 266 ; errata p. 302)	Claude Opus 5.5 (Anthropic), effort max, 30 novembre 2026
+221.tex	257	\mathfrak P	\mathcal P	7	P de la même fonte ronde que O (p. 255-257, 260, 266 ; errata p. 302)	Claude Opus 5.5 (Anthropic), effort max, 30 novembre 2026
+221.tex	260	\mathcal K	\mathcal H	8	H rond ; la page 260, (c), porte f'_*(H(nu)) à côté (p. 260-262, 265, 269-270)	Claude Opus 5.5 (Anthropic), effort max, 30 novembre 2026
+221.tex	260	\mathfrak P	\mathcal P	4	P de la même fonte ronde que O (p. 255-257, 260, 266 ; errata p. 302)	Claude Opus 5.5 (Anthropic), effort max, 30 novembre 2026
+221.tex	261	\mathcal K	\mathcal H	2	H rond ; la page 260, (c), porte f'_*(H(nu)) à côté (p. 260-262, 265, 269-270)	Claude Opus 5.5 (Anthropic), effort max, 30 novembre 2026
+221.tex	262	\mathcal K	\mathcal H	4	H rond ; la page 260, (c), porte f'_*(H(nu)) à côté (p. 260-262, 265, 269-270)	Claude Opus 5.5 (Anthropic), effort max, 30 novembre 2026
+221.tex	265	\mathcal K	\mathcal H	4	H rond ; la page 260, (c), porte f'_*(H(nu)) à côté (p. 260-262, 265, 269-270)	Claude Opus 5.5 (Anthropic), effort max, 30 novembre 2026
+221.tex	266	\mathfrak P	\mathcal P	4	P de la même fonte ronde que O (p. 255-257, 260, 266 ; errata p. 302)	Claude Opus 5.5 (Anthropic), effort max, 30 novembre 2026
+221.tex	266	\mathfrak Q	\mathcal Q	2	Q rond (p. 266)	Claude Opus 5.5 (Anthropic), effort max, 30 novembre 2026
+221.tex	269	\mathcal J	\mathcal I	3	I rond, sans jambage : l'Idéal de carré nul de S_0 dans S, distinct de J, l'Idéal de Y_0 (p. 269-271)	Claude Opus 5.5 (Anthropic), effort max, 30 novembre 2026
+221.tex	269	\mathcal K	\mathcal H	3	H rond ; la page 260, (c), porte f'_*(H(nu)) à côté (p. 260-262, 265, 269-270)	Claude Opus 5.5 (Anthropic), effort max, 30 novembre 2026
+221.tex	270	\mathcal J	\mathcal I	1	I rond, sans jambage : l'Idéal de carré nul de S_0 dans S, distinct de J, l'Idéal de Y_0 (p. 269-271)	Claude Opus 5.5 (Anthropic), effort max, 30 novembre 2026
+221.tex	270	\mathcal K	\mathcal H	5	H rond ; la page 260, (c), porte f'_*(H(nu)) à côté (p. 260-262, 265, 269-270)	Claude Opus 5.5 (Anthropic), effort max, 30 novembre 2026
+221.tex	271	\mathcal J	\mathcal I	1	I rond, sans jambage : l'Idéal de carré nul de S_0 dans S, distinct de J, l'Idéal de Y_0 (p. 269-271)	Claude Opus 5.5 (Anthropic), effort max, 30 novembre 2026
+221.tex	276	\mathfrak G	\mathcal G	1	G rond (additif)	Claude Opus 5.5 (Anthropic), effort max, 30 novembre 2026
+e221.tex	302	\mathfrak P	\mathcal P	1	P de la même fonte ronde que O (p. 255-257, 260, 266 ; errata p. 302)	Claude Opus 5.5 (Anthropic), effort max, 30 novembre 2026
+232.tex	144	\mathfrak M	\mathcal M	6	M rond (p. 144-145)	Claude Opus 5.5 (Anthropic), effort max, 30 novembre 2026
+232.tex	145	\mathfrak M	\mathcal M	2	M rond (p. 144-145)	Claude Opus 5.5 (Anthropic), effort max, 30 novembre 2026
+232.tex	147	\mathfrak F	\mathcal F	2	F rond (p. 147)	Claude Opus 5.5 (Anthropic), effort max, 30 novembre 2026
+232.tex	147	\mathfrak G	\mathcal G	4	G rond (p. 147)	Claude Opus 5.5 (Anthropic), effort max, 30 novembre 2026
+232.tex	149	\mathfrak E	\mathcal E	1	E rond (p. 149)	Claude Opus 5.5 (Anthropic), effort max, 30 novembre 2026
+232.tex	150	\mathfrak J	\mathcal I	4	I rond, sans jambage (p. 150-151)	Claude Opus 5.5 (Anthropic), effort max, 30 novembre 2026
+232.tex	151	\mathfrak J	\mathcal I	4	I rond, sans jambage (p. 150-151)	Claude Opus 5.5 (Anthropic), effort max, 30 novembre 2026
+232.tex	152	\mathfrak Q	\mathcal Q	3	Q rond (p. 152-156)	Claude Opus 5.5 (Anthropic), effort max, 30 novembre 2026
+232.tex	153	\mathfrak Q	\mathcal Q	13	Q rond (p. 152-156)	Claude Opus 5.5 (Anthropic), effort max, 30 novembre 2026
+232.tex	154	\mathfrak C	\mathcal S	1	S rond : l'ensemble de morphismes, écrit une fois S souligné (p. 154-155)	Claude Opus 5.5 (Anthropic), effort max, 30 novembre 2026
+232.tex	154	\mathfrak Q	\mathcal Q	1	Q rond (p. 152-156)	Claude Opus 5.5 (Anthropic), effort max, 30 novembre 2026
+232.tex	155	\mathfrak C	\mathcal S	4	S rond : l'ensemble de morphismes, écrit une fois S souligné (p. 154-155)	Claude Opus 5.5 (Anthropic), effort max, 30 novembre 2026
+232.tex	156	\mathfrak Q	\mathcal Q	1	Q rond (p. 152-156)	Claude Opus 5.5 (Anthropic), effort max, 30 novembre 2026
+232.tex	158	\mathfrak J	\mathcal J	6	J rond, avec jambage (p. 158)	Claude Opus 5.5 (Anthropic), effort max, 30 novembre 2026
+236.tex	240	\mathfrak G	\mathcal G	2	G rond : le faisceau tangent (p. 240)	Claude Opus 5.5 (Anthropic), effort max, 30 novembre 2026

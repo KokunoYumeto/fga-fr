@@ -48,10 +48,19 @@ trait ondulé tracé à la main. Le lecteur du 19 novembre 2026 gardait cet aspe
 compose le même texte comme on compose d'ordinaire les mathématiques : lettres en italique, soulignement rendu par
 l'italique, lettres rondes ou grasses à la place des lettres soulignées d'un trait ondulé, titres en gras. Les noms de
 foncteurs gardent leur trait ondulé : l'imprimé distingue ainsi le foncteur (trait ondulé) du schéma qui le représente (trait
-droit) ; de même les foncteurs P et D de l'exposé 232 et les pro-objets X de l'exposé 195. Un second PDF garde l'aspect du
-tapuscrit. Les deux viennent des mêmes sources (`fr/main.tex` et
+droit) ; de même les foncteurs P et D de l'exposé 232, les pro-objets X de l'exposé 195 et le faisceau algébrique A de la page
+309 (exposé 190), à côté du faisceau analytique. Un second PDF garde l'aspect du tapuscrit. Les deux viennent des mêmes sources (`fr/main.tex` et
 `fr/main-tel-que-dactylographie.tex`) : le texte est le même, mot pour mot et signe pour signe. Présentation de lecture,
 compilation et vérification : Claude Opus 5.5 (Anthropic), effort max.
+
+## Lettres relues le 30 novembre 2026
+
+Les exposés 221, 232 et 236 sont tapés avec une seconde fonte, ronde. L'édition y lisait certaines lettres de travers ; 116 places
+sont corrigées, les pages concernées toutes vues sur le fac-similé de Numdam (liste : `records/LETTRES_2026-11-30.tsv`). Exposé 221 : H rond au lieu
+de K (la page 260, (c), porte H à côté), P et Q ronds (l'espace projectif, le schéma Q de la page 266), et pages 269 à 271 deux
+Idéaux distincts, I (l'Idéal de carré nul de S_0 dans S) et J (celui de Y_0), qu'une seule lettre confondait. Exposé 232 : E, F,
+G, M et Q ronds ; l'ensemble S de morphismes des pages 154 et 155 au lieu de C ; I (p. 150 et 151) et J (p. 158). Exposé 236 :
+G rond (le faisceau tangent, p. 240). Lecture : Claude Opus 5.5 (Anthropic), effort max.
 
 ## État
 
@@ -74,9 +83,9 @@ Toutes les éditions d'EGA, de FGA et de SGA de ce projet sont recensées dans
 
 ## Contenu
 
-- [Lecteur PDF, présentation de lecture](https://github.com/KokunoYumeto/fga-fr/releases/download/fga-fr-2026-11-30b/fga-fr-2026-11-30b.pdf) :
+- [Lecteur PDF, présentation de lecture](https://github.com/KokunoYumeto/fga-fr/releases/download/fga-fr-2026-11-30c/fga-fr-2026-11-30c.pdf) :
   les huit exposés, chacun suivi de ses errata, et les Commentaires de 1962.
-- [Le même texte tel que dactylographié](https://github.com/KokunoYumeto/fga-fr/releases/download/fga-fr-2026-11-30b/fga-fr-2026-11-30b-tel-que-dactylographie.pdf) :
+- [Le même texte tel que dactylographié](https://github.com/KokunoYumeto/fga-fr/releases/download/fga-fr-2026-11-30c/fga-fr-2026-11-30c-tel-que-dactylographie.pdf) :
   l'aspect du tapuscrit (lettres droites, soulignements).
 - [sources/current](sources/current/README.md) : les sources LaTeX, un fichier par exposé (`149.tex` à `236.tex`),
   par liste d'errata (`e149.tex` à `e236.tex`) et pour les Commentaires (`com.tex`). Compiler `fr/main.tex` avec

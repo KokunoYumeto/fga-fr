@@ -71,11 +71,11 @@ foncteur $\symup{\mathop{\text{\uwave{Pic}}}\nolimits'}$ à partir des groupes d
 $\symup{\operatorname{Pic}(X\times_S S')}$, on n'a pas encore assez localisé, de
 façon précise $\symup{\mathop{\text{\uwave{Pic}}}\nolimits'}$ n'est en général pas \fquote{compatible avec la descente fidèlement plate}. Explicitons.
 
-Soit $\symup{(\mathfrak M)}$ l'ensemble des morphismes de préschémas qui sont
+Soit $\symup{(\mathcal M)}$ l'ensemble des morphismes de préschémas qui sont
 \uline{fidèlement plats et quasi-compacts}, cet ensemble est stable par
 changement de base et par composition. Soit $\symup{P}$ un foncteur contravariant de
 $\symup{(\text{\uwave{Sch}})/S}$ dans la catégorie des ensembles, et pour tout
-$\symup{S}$-morphisme $\symup{u:T'\to T}$, $\symup{u\in(\mathfrak M)}$, considérons le
+$\symup{S}$-morphisme $\symup{u:T'\to T}$, $\symup{u\in(\mathcal M)}$, considérons le
 diagramme
 \begin{equation}
 \symup{P(T)\to P(T')\rightrightarrows P(T'\times_TT')
@@ -86,28 +86,28 @@ transformé par $\symup{P}$ du diagramme
 \symup{T\leftarrow T'\mathrel{\overset{\mathrm{pr}_1,\ \mathrm{pr}_2}{\substack{\longleftarrow\\[-0.35ex]\longleftarrow}}}T'\times_TT'.}
 \]
 Si $\symup{P}$ est représentable, il résulte de la théorie de la descente ([4], I, B,
-th. 2) que le diagramme (1.5) est exact pour tout $\symup{u\in(\mathfrak M)}$. On exprime
-ce fait en disant que $\symup{P}$ est compatible avec $\symup{(\mathfrak M)}$, en l'occurrence
+th. 2) que le diagramme (1.5) est exact pour tout $\symup{u\in(\mathcal M)}$. On exprime
+ce fait en disant que $\symup{P}$ est compatible avec $\symup{(\mathcal M)}$, en l'occurrence
 que $\symup{P}$ est \fquote{compatible avec la descente fidèlement plate}, ou encore que le
 \fquote{\uline{préfaisceau}} $\symup{P}$ sur $\symup{(\text{\uwave{Sch}})/S}$ est un \fquote{\uline{faisceau}} pour la notion
-de localisation fournie par l'ensemble $\symup{(\mathfrak M)}$. Lorsque $\symup{P}$ est
+de localisation fournie par l'ensemble $\symup{(\mathcal M)}$. Lorsque $\symup{P}$ est
 quelconque, un procédé standard, bien connu dans le cas de la localisation
 topologique habituelle, permet de lui associer un \fquote{faisceau} $\symup{\mathcal P}$ et
 un homomorphisme de foncteurs $\symup{P\to\mathcal P}$, qui soit universel
 dans un sens évident. Le calcul de $\symup{\mathcal P}$ peut s'expliciter de la façon
 suivante : pour définir $\symup{\mathcal P(T)}$, on désigne, pour tout $\symup{T'}$ sur $\symup{T}$ tel
-que le morphisme $\symup{u:T'\to T\in(\mathfrak M)}$, par
+que le morphisme $\symup{u:T'\to T\in(\mathcal M)}$, par
 
 \src{145}
 $\symup{\overline H^0(T'/T,P)}$ le sous-ensemble de $\symup{P(T')}$ formé des éléments $\symup{\xi}$
 dont les deux images $\symup{\xi_1,\xi_2}$ dans $\symup{P(T'\times_TT')}$ sont telles qu'il
-existe un morphisme $\symup{v:T''\to T'\times_TT'}$, $\symup{v\in(\mathfrak M)}$,
+existe un morphisme $\symup{v:T''\to T'\times_TT'}$, $\symup{v\in(\mathcal M)}$,
 tel que $\symup{\xi_1}$ et $\symup{\xi_2}$ aient même image dans $\symup{P(T'')}$.
 
 [N. B. - L'ensemble
 $\symup{\overline H^0}$ ainsi défini est donc plus grand que l'ensemble
 $\symup{H^0(T'/T,P)}$ introduit dans [4], I, A, 4 (a).] Lorsque $\symup{T'}$ varie sur $\symup{T}$ fixé,
-(toujours avec $\symup{u\in(\mathfrak M)}$) les $\symup{\overline H^0(T'/T,P)}$ forment un
+(toujours avec $\symup{u\in(\mathcal M)}$) les $\symup{\overline H^0(T'/T,P)}$ forment un
 diagramme (indexé par l'opposée de la catégorie des $\symup{T'}$ sur $\symup{T}$ et des
 morphismes au-dessus de $\symup{T}$), et on pose
 \begin{equation}
@@ -218,13 +218,13 @@ diagramme
 Le premier énoncé résulte, grâce aux propriétés élémentaires de la descente
 fidèlement plate, de la remarque générale suivante. Si $\symup{f:X\to S}$
 est un morphisme tel que $\symup{\mathcal O_S\overset{\sim}{\to}f_*(\mathcal O_X)}$,
-alors le foncteur $\symup{\mathfrak F\rightsquigarrow f^*(\mathfrak F)}$, de la catégorie des
+alors le foncteur $\symup{\mathcal F\rightsquigarrow f^*(\mathcal F)}$, de la catégorie des
 Modules localement libres de type fini sur $\symup{S}$ dans la catégorie des Modules
 localement libres de type fini sur $\symup{X}$, est pleinement fidèle, et l'image
-essentielle est formée des Modules $\symup{\mathfrak G}$ sur $\symup{X}$ tels que
-$\symup{f_*(\mathfrak G)}$ soit localement libre, et que l'homomorphisme canonique
+essentielle est formée des Modules $\symup{\mathcal G}$ sur $\symup{X}$ tels que
+$\symup{f_*(\mathcal G)}$ soit localement libre, et que l'homomorphisme canonique
 \[
-\symup{f^*\bigl(f_*(\mathfrak G)\bigr)\to\mathfrak G}
+\symup{f^*\bigl(f_*(\mathcal G)\bigr)\to\mathcal G}
 \]
 soit un isomorphisme. Le deuxième énoncé a été prouvé par la théorie de la
 descente dans [4], I, B, 4.
@@ -327,7 +327,7 @@ La démonstration, qui sera esquissée dans les deux numéros qui suivent,
 montrera en même temps ceci : Soit $\symup{\xi}$ la section de
 $\symup{\underline{\operatorname{Pic}}_{X/S}}$ correspondant à un faisceau très ample
 $\symup{\mathcal O_X(1)}$ sur $\symup{X/S}$ (i. e. induit par une immersion projective
-$\symup{X\to P(\mathfrak E)}$) ; il existe alors une partie ouverte
+$\symup{X\to P(\mathcal E)}$) ; il existe alors une partie ouverte
 $\symup{U}$ de $\symup{\underline{\operatorname{Pic}}_{X/S}}$, réunion disjointe de parties ouvertes
 quasi-projectives sur $\symup{S}$, telle que $\symup{U}$ soit stable par la translation par
 $\symup{\xi}$, et que $\symup{\underline{\operatorname{Pic}}_{X/S}}$ soit réunion croissante des ouverts
@@ -391,16 +391,16 @@ qualificatif supplémentaire dans la suite du numéro.
 
 Soit $\symup{X}$ un préschéma. Un \uline{diviseur de Cartier} sur $\symup{X}$, ou simplement
 diviseur sur $\symup{X}$ pour simplifier, est un sous-préschéma fermé $\symup{D}$ de $\symup{X}$, défini
-par un Idéal $\symup{\mathfrak J}$ qui est un Module \uline{inversible}, i. e. engendré localement
+par un Idéal $\symup{\mathcal I}$ qui est un Module \uline{inversible}, i. e. engendré localement
 par une section \uline{non diviseur de zéro} de $\symup{\mathcal O_X}$. À $\symup{D}$ nous associons un
 Module inversible, à savoir
 \[
-\symup{\mathcal L(D)=\mathfrak J^{-1},}
+\symup{\mathcal L(D)=\mathcal I^{-1},}
 \]
-et l'injection canonique $\symup{\mathfrak J\to\mathcal O_X}$ donne un
+et l'injection canonique $\symup{\mathcal I\to\mathcal O_X}$ donne un
 homomorphisme canonique
 \[
-\symup{s_D:\mathcal O_X\to\mathfrak J^{-1}=\mathcal L(D),
+\symup{s_D:\mathcal O_X\to\mathcal I^{-1}=\mathcal L(D),
 \qquad\text{i. e.}\quad s_D\in\Gamma(X,\mathcal L(D)).}
 \]
 D'ailleurs, la donnée d'un diviseur est essentiellement \uline{équivalente} à la
@@ -416,17 +416,17 @@ des sections qui sont partout non diviseur de zéro.
 
 Supposons maintenant que l'on ait un morphisme localement de type fini
 $\symup{f:X\to S}$, et supposons pour simplifier $\symup{S}$ localement noethérien.
-Soient $\symup{\mathfrak J}$ un Idéal cohérent sur $\symup{X}$, $\symup{D}$ le sous-schéma de $\symup{X}$ qu'il
+Soient $\symup{\mathcal I}$ un Idéal cohérent sur $\symup{X}$, $\symup{D}$ le sous-schéma de $\symup{X}$ qu'il
 définit, $\symup{x\in X}$, et $\symup{s=f(x)}$. On montre que les conditions suivantes sont
 équivalentes :
 
-\noindent (i) $\symup{\mathfrak J}$ est inversible en $\symup{x}$ (i. e. $\symup{\mathfrak J_x}$ engendré
+\noindent (i) $\symup{\mathcal I}$ est inversible en $\symup{x}$ (i. e. $\symup{\mathcal I_x}$ engendré
 par un élément régulier de $\symup{\mathcal O_{X,x}}$) et $\symup{X}$ et $\symup{D}$ sont plats sur $\symup{S}$ en $\symup{x}$.
 
 \noindent (ii) $\symup{X}$ et $\symup{D}$ sont plats sur $\symup{S}$ en $\symup{x}$, et $\symup{D_s}$ est un diviseur
 de Cartier sur la fibre $\symup{X_s}$ en le point $\symup{x}$.
 
-\noindent (iii) $\symup{X}$ est plat sur $\symup{S}$ en $\symup{x}$, et $\symup{\mathfrak J_x}$ est engendré par
+\noindent (iii) $\symup{X}$ est plat sur $\symup{S}$ en $\symup{x}$, et $\symup{\mathcal I_x}$ est engendré par
 un élément $\symup{f_x}$ induisant sur $\symup{X_s}$ un germe non diviseur de zéro.
 
 On dit alors que $\symup{D}$ est un \uline{diviseur de Cartier relatif} sur $\symup{X/S}$, (ou
@@ -496,13 +496,13 @@ quotient $\symup{f_*(\mathcal L)^*/\mathcal O_S^*}$. Cette correspondance est co
 avec les changements de base. D'autre part, des considérations générales du
 type ``Künneth'' de loco citato (cf. aussi [6]) montrent que la propreté de
 $\symup{X/S}$ et la platitude de $\symup{\mathcal L}$ sur $\symup{S}$ impliquent l'existence d'un Module
-cohérent $\symup{\mathfrak Q}$ sur $\symup{S}$, défini à un isomorphisme unique près, et un
+cohérent $\symup{\mathcal Q}$ sur $\symup{S}$, défini à un isomorphisme unique près, et un
 isomorphisme de faisceaux
 \[
 \symup{f_*(\mathcal L)\overset{\sim}{\to}
-\underline{\operatorname{Hom}}_{\mathcal O_S}(\mathfrak Q,\mathcal O_S),}
+\underline{\operatorname{Hom}}_{\mathcal O_S}(\mathcal Q,\mathcal O_S),}
 \]
-la formation de $\symup{\mathfrak Q}$ étant par ailleurs
+la formation de $\symup{\mathcal Q}$ étant par ailleurs
 compatible avec les changements de base. Ici $\symup{f_*(\mathcal L)^*}$ désigne le
 sous-faisceau d'ensembles de $\symup{f_*(\mathcal L)}$ dont les sections sur $\symup{U}$ sont
 les sections de $\symup{\mathcal L}$ sur $\symup{f^{-1}(U)}$ qui définissent des diviseurs de
@@ -512,13 +512,13 @@ Cartier relatifs sur $\symup{f^{-1}(U)/U}$, i. e. qui induisent des sections non
 diviseurs de $\symup{0}$ sur les $\symup{X_s}$ ($\symup{s\in U}$). Utilisant l'hypothèse que les
 fibres $\symup{X_s}$ sont intègres, cela signifie simplement que les sections induites
 sur les fibres $\symup{X_s}$ ne sont pas identiquement nulles, ou encore en termes
-d'homomorphismes locaux $\symup{\mathfrak Q\to\mathcal O_S}$, que lesdits
+d'homomorphismes locaux $\symup{\mathcal Q\to\mathcal O_S}$, que lesdits
 homomorphismes soient surjectifs (NAKAYAMA). Cela montre que l'ensemble des
 sections de $\symup{f_*(\mathcal L)^*/\mathcal O_S^*}$ est en correspondance
-biunivoque avec l'ensemble des \uline{Modules quotients inversibles de} $\symup{\mathfrak Q}$,
-ou encore, par définition du fibré projectif $\symup{P(\mathfrak Q)}$ associé au
-Module cohérent $\symup{\mathfrak Q}$ (cf. [5], V, 2), avec l'ensemble des sections de
-$\symup{P(\mathfrak Q)}$ sur $\symup{S}$. Cette description est compatible avec la
+biunivoque avec l'ensemble des \uline{Modules quotients inversibles de} $\symup{\mathcal Q}$,
+ou encore, par définition du fibré projectif $\symup{P(\mathcal Q)}$ associé au
+Module cohérent $\symup{\mathcal Q}$ (cf. [5], V, 2), avec l'ensemble des sections de
+$\symup{P(\mathcal Q)}$ sur $\symup{S}$. Cette description est compatible avec la
 formation des images inverses, et on obtient par suite le théorème ci-après.
 
 \result{THÉORÈME}{4.3} Soient $\symup{f:X\to S}$ un morphisme propre et
@@ -530,8 +530,8 @@ $\symup{\mathcal L\otimes_{\mathcal O_S}\mathcal O_{S'}}$ localement au-dessus d
 (i. e. tels que $\symup{\mathcal L(D)}$ et
 $\symup{\mathcal L\otimes_{\mathcal O_S}\mathcal O_{S'}}$ définissent le même élément
 de $\symup{\operatorname{Pic}(X\times_SS'/S')}$). Alors il existe un Module cohérent
-$\symup{\mathfrak Q}$ sur $\symup{S}$, déterminé à un isomorphisme unique près, tel que le
-foncteur $\symup{T}$ soit représentable par le fibré projectif $\symup{P(\mathfrak Q)}$.
+$\symup{\mathcal Q}$ sur $\symup{S}$, déterminé à un isomorphisme unique près, tel que le
+foncteur $\symup{T}$ soit représentable par le fibré projectif $\symup{P(\mathcal Q)}$.
 
 \result{COROLLAIRE}{4.4} Si on suppose même $\symup{f}$ projectif, alors
 l'homomorphisme fonctoriel
@@ -545,15 +545,15 @@ $\symup{f}$ est quasi-projectif, on se ramène facilement au cas précédent par
 méthode de descente, utilisant des quasi-sections finies et plates de $\symup{X}$
 localement sur $\symup{S}$.
 
-\result{\uline{Remarque}}{4.5} Sous les conditions de 4.3, le Module $\symup{\mathfrak Q}$ sur
+\result{\uline{Remarque}}{4.5} Sous les conditions de 4.3, le Module $\symup{\mathcal Q}$ sur
 $\symup{S}$ n'est en général pas localement libre, ce qui s'exprime par le fait que la
-dimension des fibres réduites de $\symup{\mathfrak Q}$, i. e. celle des
+dimension des fibres réduites de $\symup{\mathcal Q}$, i. e. celle des
 $\symup{H^0(X_s,\mathcal L_s)}$ pour $\symup{s\in S}$ variable, peut faire des \uline{sauts}. Étant
-donné un Module cohérent $\symup{\mathfrak Q}$ sur le préschéma localement noethérien
-$\symup{S}$, on vérifie facilement que pour un $\symup{s\in S}$ donné, $\symup{\mathfrak Q}$ est libre
-en $\symup{s}$ si et seulement si $\symup{P(\mathfrak Q)}$ est plat sur $\symup{S}$ en les
+donné un Module cohérent $\symup{\mathcal Q}$ sur le préschéma localement noethérien
+$\symup{S}$, on vérifie facilement que pour un $\symup{s\in S}$ donné, $\symup{\mathcal Q}$ est libre
+en $\symup{s}$ si et seulement si $\symup{P(\mathcal Q)}$ est plat sur $\symup{S}$ en les
 points au-dessus de $\symup{s}$, (auquel cas il sera donc même simple sur $\symup{S}$ en les
-points au-dessus de $\symup{s}$) ; en l'occurrence, $\symup{\mathfrak Q}$ étant défini en termes
+points au-dessus de $\symup{s}$) ; en l'occurrence, $\symup{\mathcal Q}$ étant défini en termes
 de $\symup{\mathcal L}$ comme ci-dessus, cela signifie aussi que la formation de
 l'image directe $\symup{f_*(\mathcal L)}$ ``\uline{commute avec le changement de base au}
 
@@ -603,21 +603,21 @@ associés à des Modules localement libres} partout non nuls) : cela tient au fa
 que, lorsque $\symup{\mathcal L}$ sur $\symup{X\times_SS'}$ est, comme au début du présent
 numéro, alors $\symup{f'_*(\mathcal L)}$ est un Module \uline{localement libre} $\symup{\neq0}$, dont la
 formation commute au changement de base ; avec les notations de 4.3,
-$\symup{\mathfrak Q}$ sera alors isomorphe au dual de $\symup{f'_*(\mathcal L)}$. Utilisant le
+$\symup{\mathcal Q}$ sera alors isomorphe au dual de $\symup{f'_*(\mathcal L)}$. Utilisant le
 critère général ([5], IV, 4.7), nous allons en conclure la représentabilité de
-$\symup{P^+}$. Dans loco citato, nous prendrons pour $\symup{\mathfrak C}$ l'ensemble des
+$\symup{P^+}$. Dans loco citato, nous prendrons pour $\symup{\mathcal S}$ l'ensemble des
 morphismes fidèlement
 
 \src{155}
 plats et quasi-compacts de préschémas (qui sont bien des épimorphismes
 effectifs en vertu de [4], I B). La condition (a) de loco citato, à savoir que
-(+) est représentable par morphismes éléments de $\symup{\mathfrak C}$, est vérifiée
+(+) est représentable par morphismes éléments de $\symup{\mathcal S}$, est vérifiée
 comme on vient de le voir ; de même la condition (b), qui signifie que le
 foncteur $\symup{\text{\uwave{P}}^+}$ est compatible avec la descente fidèlement plate
 quasi-compacte, ce qui est immédiat. Reste à prouver la condition (c) de loco
 citato, à savoir que l'équivalence $\symup{R}$ dans le préschéma $\symup{D^+}$ déduite du
-morphisme $\symup{\mathfrak C}$-représentable (+) est $\symup{\mathfrak C}$-effective, i. e. est
-effective et telle que $\symup{D^+\to D^+/R}$ soit $\symup{\in\mathfrak C}$.
+morphisme $\symup{\mathcal S}$-représentable (+) est $\symup{\mathcal S}$-effective, i. e. est
+effective et telle que $\symup{D^+\to D^+/R}$ soit $\symup{\in\mathcal S}$.
 Pour ceci on note d'abord que les ouverts $\symup{D^{+Q}}$ de $\symup{D^+}$ correspondants aux
 divers polynômes de Hilbert virtuels $\symup{Q\in\text{\uwave{Q}}[t]}$ sont stables par $\symup{R}$
 (car les fibres de $\symup{R}$ sont connexes), ce qui nous ramène à montrer que pour
@@ -669,7 +669,7 @@ Picard dans des cas où ceux-ci ne sont pas séparés, et où la première méth
 échoue donc nécessairement. (Techniquement, la difficulté provient du fait que
 lorsque les fibres géométriques de $\symup{f}$ ne sont plus intègres, alors le foncteur
 envisagé dans 4.3 n'est plus représentable par le fibré projectif
-$\symup{P(\mathfrak Q)}$ lui-même, mais par un \uline{ouvert} dudit, ce qui conduit à la
+$\symup{P(\mathcal Q)}$ lui-même, mais par un \uline{ouvert} dudit, ce qui conduit à la
 question délicate du passage au quotient par une relation d'équivalence plate
 mais non propre.)
 
@@ -766,9 +766,9 @@ ici un cas particulier :
 
 \result{PROPOSITION}{6.3} Soit $\symup{f:X\to S}$ un morphisme propre,
 soient $\symup{X_1}$ et $\symup{X_2}$ deux sous-préschémas de $\symup{X}$ plats sur $\symup{S}$, définis par
-deux Idéaux cohérents $\symup{\mathfrak J_1}$ et $\symup{\mathfrak J_2}$ tels que
-$\symup{\mathfrak J_1\cap\mathfrak J_2=(0)}$ et que
-$\symup{\mathcal O_X/(\mathfrak J_1+\mathfrak J_2)}$ soit plat sur $\symup{S}$ (i. e. le
+deux Idéaux cohérents $\symup{\mathcal J_1}$ et $\symup{\mathcal J_2}$ tels que
+$\symup{\mathcal J_1\cap\mathcal J_2=(0)}$ et que
+$\symup{\mathcal O_X/(\mathcal J_1+\mathcal J_2)}$ soit plat sur $\symup{S}$ (i. e. le
 sous-préschéma de $\symup{X}$ sup de $\symup{X_1}$ et $\symup{X_2}$ est $\symup{X}$, tandis que leur inf $\symup{Z}$
 est plat sur $\symup{S}$). Supposons de plus que, pour tout $\symup{s\in S}$, les Hom $\symup{k(s)\to H^0(X_{i_s},\mathcal O_{X_{i_s}})}$,
 $\symup{i=1,2}$, soient bijectifs. Alors l'homomorphisme naturel de foncteurs

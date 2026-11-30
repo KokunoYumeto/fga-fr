@@ -84,8 +84,8 @@
 % \uline, \uwave). The reading edition sets it as mathematics is usually set: letters in italics, typed underlining as
 % emphasis, a wavy underlined capital as a script letter (or, for number systems and the like, a bold one), headings in
 % bold. A wavy underlined name keeps its wave, because the print sets the functor (wavy underline) apart from the scheme
-% that represents it (straight underline); so do the functors P and D of exposé 232 and the pro-objects X of exposé
-% 195. Nothing in the text changes. With \newcommand{\FgaTypedLook}{} before this file is read, everything is set as it
+% that represents it (straight underline); so do the functors P and D of exposé 232, the pro-objects X of exposé 195 and the
+% algebraic sheaf A of p. 309 (exposé 190), beside the analytic one. Nothing in the text changes. With \newcommand{\FgaTypedLook}{} before this file is read, everything is set as it
 % was typed.
 % ---------------------------------------------------------------------------------------------------------------
 \ifdefined\FgaTypedLook\else
@@ -96,6 +96,9 @@
 \tl_new:N \g_fga_sid_tl
 \cs_new_eq:NN \fga_sid_old:n \sid
 \cs_set_protected:Npn \sid #1 { \tl_gset:Nn \g_fga_sid_tl { #1 } \fga_sid_old:n { #1 } }
+\tl_new:N \g_fga_src_tl
+\cs_new_eq:NN \fga_src_old:n \src
+\cs_set_protected:Npn \src #1 { \tl_gset:Nn \g_fga_src_tl { #1 } \fga_src_old:n { #1 } }
 \cs_new_protected:Npn \fga_script:n #1 { \ensuremath { \mathcal { #1 } } }
 \cs_new_protected:Npn \fga_bold:n #1 { \ensuremath { \mathbf { #1 } } }
 \cs_new_protected:Npn \fga_frak:n #1 { \ensuremath { \mathfrak { #1 } } }
@@ -103,6 +106,12 @@
 \cs_new_protected:Npn \fga_letter:n #1 { \FgaTypedWave { $ #1 $ } }
 \cs_new_protected:Npn \fga_wave:n #1
   {
+    \str_case_e:nnF { \g_fga_sid_tl / \g_fga_src_tl / #1 }
+      {
+        { 190/309/A } { \fga_letter:n { A } } % beside the script A of the same page
+        { 232/156/P } { \fga_bold:n { P } } % projective space
+      }
+      {
     \str_case_e:nnF { \g_fga_sid_tl / #1 }
       {
         { 195/G } { \fga_script:n { G } }
@@ -128,6 +137,7 @@
             { Sch } { \fga_name:n { Sch } } { Tor } { \fga_name:n { Tor } }
           }
           { \emph { #1 } }
+      }
       }
   }
 \ExplSyntaxOff
