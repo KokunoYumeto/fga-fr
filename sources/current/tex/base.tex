@@ -117,9 +117,12 @@
 \ExplSyntaxOff
 \protected\def\uwave#1{\csname fga_wave:n\endcsname{#1}}
 \protected\def\uline#1{\emph{#1}}
+\let\FgaUnderlineMath\underline % exposé 149 marks emphasis in the text with \underline
+\protected\def\underline#1{\relax\ifmmode\FgaUnderlineMath{#1}\else\emph{#1}\fi}
 \AtBeginDocument{\protected\def\symup#1{#1}}
 \makeatletter
-\newcommand{\FgaPlainHeading}{\let\normalfont\relax\let\uwave\@firstofone\let\uline\@firstofone}
+\newcommand{\FgaPlainHeading}{\let\normalfont\relax\let\uwave\@firstofone\let\uline\@firstofone
+  \protected\def\underline##1{\relax\ifmmode\FgaUnderlineMath{##1}\else##1\fi}}
 \renewcommand{\fsection}[2]{%
   \section*{\FgaPlainHeading #1. #2}%
   \addcontentsline{toc}{section}{#1. #2}%
