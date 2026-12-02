@@ -83,10 +83,11 @@ Toutes les éditions d'EGA, de FGA et de SGA de ce projet sont recensées dans
 
 ## Contenu
 
-- [Lecteur PDF, présentation de lecture](https://github.com/KokunoYumeto/fga-fr/releases/download/fga-fr-2026-11-30c/fga-fr-2026-11-30c.pdf) :
+- [Lecteur PDF, présentation de lecture](https://github.com/KokunoYumeto/fga-fr/releases/download/fga-fr-2026-12-02/fga-fr-2026-12-02.pdf) :
   les huit exposés, chacun suivi de ses errata, et les Commentaires de 1962.
-- [Le même texte tel que dactylographié](https://github.com/KokunoYumeto/fga-fr/releases/download/fga-fr-2026-11-30c/fga-fr-2026-11-30c-tel-que-dactylographie.pdf) :
+- [Le même texte tel que dactylographié](https://github.com/KokunoYumeto/fga-fr/releases/download/fga-fr-2026-12-02/fga-fr-2026-12-02-tel-que-dactylographie.pdf) :
   l'aspect du tapuscrit (lettres droites, soulignements).
+- Deuxième lecture du 2 décembre 2026 (les 211 pages relues contre l'imprimé, 348 corrections de l'imprimé en annexe) : [sources LaTeX](https://github.com/KokunoYumeto/fga-fr/releases/download/fga-fr-2026-12-02/fga-fr-sources-2026-12-02.zip) des deux éditions et [relevé](https://github.com/KokunoYumeto/fga-fr/releases/download/fga-fr-2026-12-02/fga-deuxieme-lecture-registres-2026-12-02.zip) ([notes de publication](https://github.com/KokunoYumeto/fga-fr/releases/tag/fga-fr-2026-12-02)). Les sources de `sources/current` sont celles du 30 novembre.
 - [sources/current](sources/current/README.md) : les sources LaTeX, un fichier par exposé (`149.tex` à `236.tex`),
   par liste d'errata (`e149.tex` à `e236.tex`) et pour les Commentaires (`com.tex`). Compiler `fr/main.tex` avec
   LuaLaTeX depuis le dossier `fr`, en trois passes (ou `fr/main-tel-que-dactylographie.tex` pour l'aspect du tapuscrit) ;
